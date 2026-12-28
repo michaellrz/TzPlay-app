@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TzPlay — Termos de Uso e Política de Privacidade</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #090b10;
+        color: #f4f6fb;
+        font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+        line-height: 1.5;
+      }
+      main {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        font-weight: 800;
+      }
+      h1 {
+        font-size: 36px;
+      }
+      h2 {
+        margin-top: 40px;
+        font-size: 28px;
+      }
+      h3 {
+        margin-top: 24px;
+        font-size: 22px;
+      }
+      p,
+      li {
+        color: #c5cbe0;
+        font-size: 18px;
+      }
+      .meta,
+      .note {
+        color: #9aa3b8;
+      }
+      .tabs {
+        margin-top: 24px;
+      }
+      button {
+        margin: 0 12px 12px 0;
+        padding: 12px 20px;
+        border: 0;
+        border-radius: 12px;
+        background: #1a2030;
+        color: #f4f6fb;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      button.is-on {
+        background: #3b82f6;
+        color: #fff;
+      }
+      .lang {
+        margin-top: 16px;
+      }
+      a {
+        color: #93c5fd;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>TzPlay</h1>
+      <p class="meta" id="meta"></p>
+      <p class="note" id="tmdb"></p>
+      <div class="lang">
+        <button type="button" id="lang-pt" class="is-on">Português</button>
+        <button type="button" id="lang-en">English</button>
+      </div>
+      <div class="tabs">
+        <button type="button" id="tab-terms" class="is-on">Termos de Uso</button>
+        <button type="button" id="tab-privacy">Política de Privacidade</button>
+      </div>
+      <article id="doc"></article>
+      <p class="meta">
+        Desenvolvedor / Developer: Michael Rezende<br />
+        Suporte / Support: <a href="mailto:michaeldrezende@gmail.com">michaeldrezende@gmail.com</a>
+      </p>
+    </main>
+    <script>
+      var APP = {
+        name: 'TzPlay',
+        terms: '1.1.0',
+        privacy: '1.1.0',
+        updated: '2026-12-28',
+        developer: 'Michael Rezende',
+        email: 'michaeldrezende@gmail.com',
+        tmdbPt: 'Este produto utiliza a API do TMDB, mas não é endossado ou certificado pelo TMDB.',
+        tmdbEn: 'This product uses the TMDB API but is not endorsed or certified by TMDB.',
+      };
+
+      var DOCS = {
+        'pt-BR': {
+          termsTitle: 'Termos de Uso',
+          privacyTitle: 'Política de Privacidade',
+          tabTerms: 'Termos de Uso',
+          tabPrivacy: 'Política de Privacidade',
+          meta: 'Versão dos termos {terms} · Versão da privacidade {privacy} · Atualizado em {updated}',
+          tmdb: APP.tmdbPt,
+          terms: [
+            {
+              title: '1. Natureza do aplicativo',
+              paragraphs: [
+                '{app} é exclusivamente um reprodutor de mídia. Ele reproduz URLs, listas M3U e credenciais Xtream Codes informadas pelo próprio usuário.',
+                'O aplicativo não fornece, não vende, não revende, não hospeda, não recomenda, não faz curadoria e não distribui canal, filme, série, sinal de TV ou qualquer conteúdo audiovisual.',
+                'Qualquer catálogo exibido vem da lista ou do servidor configurado pelo usuário. Sem essa lista, o {app} não oferece programação própria.',
+              ],
+            },
+            {
+              title: '2. Responsabilidade do usuário e direitos autorais',
+              paragraphs: [
+                'O usuário é o único e exclusivo responsável pela origem, legalidade, titularidade e autorização das listas, links, servidores ou credenciais inseridos no aplicativo.',
+                'É proibido usar o {app} para acessar, reproduzir, transmitir ou distribuir conteúdo protegido por direitos autorais ou conexos sem autorização dos detentores legais.',
+                'O desenvolvedor não controla, não acessa, não monitora e não conhece de antemão o conteúdo reproduzido pelo usuário.',
+                'O desenvolvedor isenta-se de responsabilidade civil, penal, administrativa ou indenizatória decorrente do uso indevido do software, inclusive conexões com servidores não autorizados, bloqueios ou práticas de pirataria.',
+              ],
+            },
+            {
+              title: '3. Ausência de vínculo com terceiros',
+              paragraphs: [
+                'O {app} não possui vínculo, parceria, patrocínio, endosso, certificação ou afiliação com provedores de listas, operadoras de TV ou plataformas de streaming, inclusive Netflix, Prime Video, Disney+ e Max.',
+                'O desenvolvedor não comercializa assinaturas de conteúdo e não se responsabiliza por compras, cobranças, reembolsos, quedas de serviço ou promessas feitas por terceiros.',
+              ],
+            },
+            {
+              title: '4. Integrações opcionais de terceiros',
+              paragraphs: [
+                'O suporte à API do TMDB (The Movie Database) é opcional e opera no modelo Bring Your Own Key: o usuário cria a própria conta e informa a própria chave.',
+                'O aplicativo funciona sem nenhuma chave do TMDB. Sem a chave, o {app} usa apenas os dados que vieram na lista do usuário.',
+                'O desenvolvedor não fornece chaves de API, não faz proxy das requisições em servidor próprio e não mantém cache compartilhado de dados de terceiros entre usuários.',
+                'O desenvolvedor não se responsabiliza pela aprovação, suspensão, limites, cobrança, bloqueio ou conformidade do usuário com os termos de serviços externos.',
+                'OpenSubtitles e Trakt, quando usados, também dependem de chave ou identificador informado pelo usuário e seguem os termos desses serviços.',
+                '{tmdbPt}',
+              ],
+            },
+            {
+              title: '5. Trailers e aplicativos externos',
+              paragraphs: [
+                'Quando um trailer é aberto, o {app} solicita o vídeo ao YouTube. O YouTube é um serviço de terceiro, com termos e privacidade próprios.',
+                'Se o aplicativo exibir atalho para abrir outro aplicativo já instalado na TV, ele apenas pede ao sistema operacional a abertura do destino, quando isso for suportado.',
+                'O {app} não lê contas privadas de outros aplicativos, não verifica assinaturas reais, não quebra sandbox, não burla DRM e não captura nem embute streams de terceiros.',
+              ],
+            },
+            {
+              title: '6. Teste, licença e pagamento',
+              paragraphs: [
+                'O download do {app} é gratuito. Depois do aceite, o aplicativo libera um teste de 7 dias nesta TV.',
+                'Terminado o teste, o uso contínuo depende de uma licença vitalícia de R$ 39,90 por TV. A licença vale só para o aparelho ativado.',
+                'O pagamento é feito por Pix, fora da loja da Samsung. A TV mostra um código. Depois da confirmação do pagamento, o desenvolvedor envia o código de ativação para digitar no próprio aplicativo.',
+                'Se o aplicativo for desinstalado, a licença pode ser recuperada nesta mesma TV com o mesmo código de ativação. O {app} não inclui lista, canal ou conteúdo.',
+              ],
+            },
+            {
+              title: '7. Isenção de garantias e limitação de responsabilidade',
+              paragraphs: [
+                'O software é fornecido "como está" e "conforme disponível", sem garantia de funcionamento ininterrupto, compatibilidade com qualquer formato ou codec, ou estabilidade de servidores externos.',
+                'Na máxima extensão permitida pela lei aplicável, o desenvolvedor não responde por lucros cessantes, perda de dados, interrupção de serviço ou danos indiretos decorrentes do uso do aplicativo ou de serviços de terceiros.',
+                'Nada nestes termos exclui direitos do consumidor que a lei não permita afastar.',
+                'Suporte: {email}. Desenvolvedor: {developer}.',
+              ],
+            },
+            {
+              title: '8. Aceite, maioridade e atualizações',
+              paragraphs: [
+                'Ao marcar o aceite, o usuário confirma ter 18 anos ou mais, ou possuir autorização legal aplicável, e concorda com estes Termos de Uso e com a Política de Privacidade vigentes.',
+                'Se a versão dos Termos de Uso ou da Política de Privacidade mudar, o aplicativo pedirá um novo aceite antes de liberar o uso.',
+                'Versão dos termos: {terms}. Versão da privacidade: {privacy}. Atualizado em {updated}.',
+                'Estes termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro do domicílio do usuário quando a legislação de consumo assim exigir; nos demais casos, o foro do domicílio do desenvolvedor, salvo regra legal em contrário.',
+              ],
+            },
+          ],
+          privacy: [
+            {
+              title: '1. Não coleta em servidor próprio',
+              paragraphs: [
+                'O {app} não coleta, não transmite, não vende e não armazena em servidores do desenvolvedor as listas M3U, URLs, credenciais Xtream Codes, histórico de reprodução ou chaves de API inseridas pelo usuário.',
+                'O desenvolvedor não opera um backend de contas, catálogo ou telemetria para este aplicativo.',
+              ],
+            },
+            {
+              title: '2. Armazenamento local',
+              paragraphs: [
+                'Credenciais, preferências, perfis, progresso, chaves opcionais, o registro de aceite, a data do teste e a licença desta TV ficam salvos no armazenamento local do dispositivo.',
+                'O identificador da TV é usado só para montar o código de ativação neste aparelho. Ele não é enviado a um servidor do desenvolvedor.',
+                'Esses dados podem ser removidos ao limpar os dados do aplicativo ou ao desinstalá-lo. A licença pode ser reativada nesta TV com o código de ativação.',
+                'O backup JSON, se o usuário copiar ou restaurar, pode conter listas, credenciais e ajustes. Esse arquivo permanece sob controle do usuário.',
+              ],
+            },
+            {
+              title: '3. Comunicação direta com terceiros',
+              paragraphs: [
+                'Ao carregar uma lista, o aparelho fala direto com o servidor ou endereço informado pelo usuário. Essa comunicação segue a política de privacidade desse terceiro.',
+                'Se o usuário ligar o TMDB com a própria chave, o aparelho consulta a API do TMDB. {tmdbPt}',
+                'OpenSubtitles, Trakt e trailers do YouTube, quando usados, também geram comunicação direta entre o aparelho e esses serviços.',
+              ],
+            },
+            {
+              title: '4. Suporte, denúncias e identificação',
+              paragraphs: [
+                'Se o usuário ou um titular de direitos escrever voluntariamente para {email}, os dados enviados serão usados só para atendimento, suporte ou análise do pedido.',
+                'Desenvolvedor: {developer}. Aplicativo: {app}. Versão da privacidade: {privacy}. Atualizado em {updated}.',
+                'Pedidos relativos à LGPD, inclusive acesso, correção ou exclusão de dados enviados por e-mail, podem ser feitos pelo mesmo endereço.',
+              ],
+            },
+          ],
+        },
+        'en-US': {
+          termsTitle: 'Terms of Use',
+          privacyTitle: 'Privacy Policy',
+          tabTerms: 'Terms of Use',
+          tabPrivacy: 'Privacy Policy',
+          meta: 'Terms version {terms} · Privacy version {privacy} · Updated on {updated}',
+          tmdb: APP.tmdbEn,
+          terms: [
+            {
+              title: '1. Nature of the application',
+              paragraphs: [
+                '{app} is solely a media player. It plays URLs, M3U playlists and Xtream Codes credentials supplied by the user.',
+                'The application does not provide, sell, resell, host, recommend, curate or distribute any channel, movie, series, TV signal or audiovisual content.',
+                'Any catalog shown comes from the playlist or server configured by the user. Without that playlist, {app} offers no programming of its own.',
+              ],
+            },
+            {
+              title: '2. User responsibility and copyright',
+              paragraphs: [
+                'The user is solely responsible for the origin, legality, ownership and authorization of playlists, links, servers or credentials entered in the application.',
+                'It is forbidden to use {app} to access, play, transmit or distribute copyrighted or related content without authorization from the legal rights holders.',
+                'The developer does not control, access, monitor or know in advance the content played by the user.',
+                'The developer is not liable, civilly, criminally, administratively or for damages, for misuse of the software, including connections to unauthorized servers, blocks or piracy.',
+              ],
+            },
+            {
+              title: '3. No affiliation with third parties',
+              paragraphs: [
+                '{app} has no partnership, sponsorship, endorsement, certification or affiliation with playlist providers, TV operators or streaming platforms, including Netflix, Prime Video, Disney+ and Max.',
+                'The developer does not sell content subscriptions and is not responsible for purchases, charges, refunds, service outages or promises made by third parties.',
+              ],
+            },
+            {
+              title: '4. Optional third-party integrations',
+              paragraphs: [
+                'TMDB (The Movie Database) support is optional and uses a Bring Your Own Key model: the user creates their own account and enters their own key.',
+                'The application works with no TMDB key. Without a key, {app} uses only the data that came with the user playlist.',
+                'The developer does not provide API keys, does not proxy requests through a developer server and does not keep a shared cache of third-party data across users.',
+                'The developer is not responsible for approval, suspension, limits, billing, blocking or the user compliance with third-party terms.',
+                'OpenSubtitles and Trakt, when used, also depend on a key or identifier supplied by the user and follow those services’ terms.',
+                '{tmdbEn}',
+              ],
+            },
+            {
+              title: '5. Trailers and external applications',
+              paragraphs: [
+                'When a trailer is opened, {app} requests the video from YouTube. YouTube is a third-party service with its own terms and privacy policy.',
+                'If the application shows a shortcut to open another app already installed on the TV, it only asks the operating system to open that destination, when supported.',
+                '{app} does not read private accounts of other apps, does not verify real subscriptions, does not break sandboxing, does not bypass DRM and does not capture or embed third-party streams.',
+              ],
+            },
+            {
+              title: '6. Trial, license and payment',
+              paragraphs: [
+                'Downloading {app} is free. After acceptance, the application unlocks a 7-day trial on this TV.',
+                'When the trial ends, continued use requires a lifetime license of R$ 39.90 per TV. The license applies only to the activated device.',
+                'Payment is made by Pix, outside the Samsung store. The TV shows a code. After payment is confirmed, the developer sends an activation code to type in the application itself.',
+                'If the application is uninstalled, the license can be recovered on this same TV with the same activation code. {app} does not include a playlist, channel or content.',
+              ],
+            },
+            {
+              title: '7. Disclaimer of warranties and limitation of liability',
+              paragraphs: [
+                'The software is provided "as is" and "as available", with no warranty of uninterrupted operation, compatibility with every video format or codec, or stability of external servers.',
+                'To the maximum extent permitted by applicable law, the developer is not liable for lost profits, data loss, service interruption or indirect damages arising from use of the application or third-party services.',
+                'Nothing in these terms excludes consumer rights that the law does not allow to be waived.',
+                'Support: {email}. Developer: {developer}.',
+              ],
+            },
+            {
+              title: '8. Acceptance, age and updates',
+              paragraphs: [
+                'By confirming acceptance, the user states that they are 18 or older, or have applicable legal authorization, and agrees to these Terms of Use and the current Privacy Policy.',
+                'If the Terms of Use version or the Privacy Policy version changes, the application will require a new acceptance before use.',
+                'Terms version: {terms}. Privacy version: {privacy}. Updated on {updated}.',
+                'These terms are governed by the laws of the Federative Republic of Brazil. The user domicile forum applies when consumer law so requires; otherwise the developer domicile forum applies, unless mandatory law provides otherwise.',
+              ],
+            },
+          ],
+          privacy: [
+            {
+              title: '1. No collection on a developer server',
+              paragraphs: [
+                '{app} does not collect, transmit, sell or store on developer servers the M3U playlists, URLs, Xtream Codes credentials, playback history or API keys entered by the user.',
+                'The developer does not operate an account, catalog or telemetry backend for this application.',
+              ],
+            },
+            {
+              title: '2. Local storage',
+              paragraphs: [
+                'Credentials, preferences, profiles, progress, optional keys, the acceptance record, the trial date and this TV license stay in the device local storage.',
+                'The TV identifier is used only to build the activation code on this device. It is not sent to a developer server.',
+                'That data can be removed by clearing the application data or uninstalling the app. The license can be restored on this TV with the activation code.',
+                'A JSON backup, if the user copies or restores it, may contain playlists, credentials and settings. That file stays under the user control.',
+              ],
+            },
+            {
+              title: '3. Direct communication with third parties',
+              paragraphs: [
+                'When a playlist is loaded, the device talks directly to the server or address entered by the user. That communication follows the third party privacy policy.',
+                'If the user turns on TMDB with their own key, the device queries the TMDB API. {tmdbEn}',
+                'OpenSubtitles, Trakt and YouTube trailers, when used, also create direct communication between the device and those services.',
+              ],
+            },
+            {
+              title: '4. Support, reports and identification',
+              paragraphs: [
+                'If the user or a rights holder voluntarily writes to {email}, the data sent will be used only for support, handling or review of that request.',
+                'Developer: {developer}. Application: {app}. Privacy version: {privacy}. Updated on {updated}.',
+                'Requests related to Brazilian LGPD, including access, correction or deletion of data sent by email, can be made at the same address.',
+              ],
+            },
+          ],
+        },
+      };
+
+      var lang = 'pt-BR';
+      var doc = 'terms';
+
+      function fill(text) {
+        return text
+          .split('{app}').join(APP.name)
+          .split('{developer}').join(APP.developer)
+          .split('{email}').join(APP.email)
+          .split('{terms}').join(APP.terms)
+          .split('{privacy}').join(APP.privacy)
+          .split('{updated}').join(APP.updated)
+          .split('{tmdbPt}').join(APP.tmdbPt)
+          .split('{tmdbEn}').join(APP.tmdbEn);
+      }
+
+      function render() {
+        var pack = DOCS[lang];
+        var sections = doc === 'privacy' ? pack.privacy : pack.terms;
+        var title = doc === 'privacy' ? pack.privacyTitle : pack.termsTitle;
+        document.documentElement.lang = lang;
+        document.getElementById('meta').textContent = fill(pack.meta);
+        document.getElementById('tmdb').textContent = pack.tmdb;
+        document.getElementById('tab-terms').textContent = pack.tabTerms;
+        document.getElementById('tab-privacy').textContent = pack.tabPrivacy;
+        document.getElementById('lang-pt').className = lang === 'pt-BR' ? 'is-on' : '';
+        document.getElementById('lang-en').className = lang === 'en-US' ? 'is-on' : '';
+        document.getElementById('tab-terms').className = doc === 'terms' ? 'is-on' : '';
+        document.getElementById('tab-privacy').className = doc === 'privacy' ? 'is-on' : '';
+        var html = '<h2>' + title + '</h2>';
+        for (var i = 0; i < sections.length; i += 1) {
+          html += '<h3>' + fill(sections[i].title) + '</h3>';
+          for (var j = 0; j < sections[i].paragraphs.length; j += 1) {
+            html += '<p>' + fill(sections[i].paragraphs[j]) + '</p>';
+          }
+        }
+        document.getElementById('doc').innerHTML = html;
+      }
+
+      document.getElementById('lang-pt').onclick = function () {
+        lang = 'pt-BR';
+        render();
+      };
+      document.getElementById('lang-en').onclick = function () {
+        lang = 'en-US';
+        render();
+      };
+      document.getElementById('tab-terms').onclick = function () {
+        doc = 'terms';
+        render();
+      };
+      document.getElementById('tab-privacy').onclick = function () {
+        doc = 'privacy';
+        render();
+      };
+      render();
+    </script>
+  </body>
+</html>
