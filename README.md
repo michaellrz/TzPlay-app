@@ -105,14 +105,6 @@ O autor autoriza o Apps2Samsung e o TV-Store a redistribuir o `.wgt` publicado n
 
 Quando sair uma versão nova, ela entra numa Release deste repositório. O Apps2Samsung encontra a versão sozinho. A TV não atualiza sozinha: abra o Apps2Samsung e instale a atualização.
 
-## Doação
-
-O TzPlay continua gratuito se ninguém doar. A doação é só um apoio.
-
-Ko-fi: [https://ko-fi.com/michaellrz](https://ko-fi.com/michaellrz)
-
-Se quiser avisar, escreva para [tzplayapp@gmail.com](mailto:tzplayapp@gmail.com).
-
 ## Privacidade e termos
 
 - [Termos de Uso e Política de Privacidade](https://michaellrz.github.io/TzPlay-app/legal.html)
