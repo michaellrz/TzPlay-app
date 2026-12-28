@@ -1,8 +1,8 @@
 # TzPlay
 
-Player de IPTV para Samsung Smart TV com Tizen 6.0 ou superior.
+Player de vídeo para Samsung Smart TV com Tizen 6.0 ou superior.
 
-O TzPlay abre a lista que você já usa, em Xtream Codes ou M3U. Canais, filmes e séries vêm dessa lista. O aplicativo não vende nem inclui conteúdo.
+O TzPlay reproduz o que você configurar, com Xtream Codes ou M3U. Canais, filmes e séries vêm dessa configuração. O aplicativo não vende nem inclui conteúdo. Quem usa decide o que abrir.
 
 Download e uso são gratuitos. Não há teste, ativação nem mensalidade.
 
@@ -27,7 +27,7 @@ As imagens deste README foram capturadas com o catálogo de demonstração. Tít
 
 ### Entrada
 
-Entre com servidor, usuário e senha do painel Xtream, ou com o endereço da lista M3U.
+Entre com servidor, usuário e senha do Xtream Codes, ou com o endereço da lista M3U.
 
 ![Tela de login](screenshots/login.png)
 
