@@ -14,7 +14,7 @@ O autor autoriza o Apps2Samsung e o TV-Store a redistribuir o arquivo `TzPlay.wg
 
 Nada no aplicativo depende de pagamento. Quem não doar usa o TzPlay por completo.
 
-Para doar, use o Pix neste link: [https://nubank.com.br/cobrar/5tz55/6b3298c5-738f-4620-abcc-988b77f6e699](https://nubank.com.br/cobrar/5tz55/6b3298c5-738f-4620-abcc-988b77f6e699). Se quiser, avise [michaeldrezende@gmail.com](mailto:michaeldrezende@gmail.com).
+Para doar, use o Pix neste link: [https://nubank.com.br/cobrar/5tz55/6b3298c5-738f-4620-abcc-988b77f6e699](https://nubank.com.br/cobrar/5tz55/6b3298c5-738f-4620-abcc-988b77f6e699). Se quiser, avise [tzplayapp@gmail.com](mailto:tzplayapp@gmail.com).
 
 Página de instalação: [https://michaellrz.github.io/TzPlay-app/](https://michaellrz.github.io/TzPlay-app/)
 
@@ -37,5 +37,5 @@ Quando sair uma versão nova, publique uma Release nova neste repositório. O Ap
 ## Privacidade e termos
 
 - [Termos de Uso e Política de Privacidade](https://michaellrz.github.io/TzPlay-app/legal.html)
-- Suporte: [michaeldrezende@gmail.com](mailto:michaeldrezende@gmail.com)
-- Desenvolvedor: Michael Rezende
+- Suporte: [tzplayapp@gmail.com](mailto:tzplayapp@gmail.com)
+- Desenvolvedor: michaellrz
