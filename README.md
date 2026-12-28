@@ -109,7 +109,7 @@ Quando sair uma versão nova, ela entra numa Release deste repositório. O Apps2
 
 O TzPlay continua gratuito se ninguém doar. A doação é só um apoio.
 
-Pix: [https://nubank.com.br/cobrar/5tz55/6b3298c5-738f-4620-abcc-988b77f6e699](https://nubank.com.br/cobrar/5tz55/6b3298c5-738f-4620-abcc-988b77f6e699)
+Ko-fi: [https://ko-fi.com/michaellrz](https://ko-fi.com/michaellrz)
 
 Se quiser avisar, escreva para [tzplayapp@gmail.com](mailto:tzplayapp@gmail.com).
 
