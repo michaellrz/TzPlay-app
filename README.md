@@ -1,20 +1,22 @@
 # TzPlay
 
-Player de mídia para **Samsung Tizen 6.0+**. O download é grátis. O TzPlay **não inclui lista, canal, filme ou série**. Você usa a sua própria lista Xtream Codes ou M3U.
+Player de mídia para **Samsung Tizen 6.0+**. O TzPlay é **gratuito**. Ele **não inclui lista, canal, filme ou série**. Você usa a sua própria lista Xtream Codes ou M3U.
 
 Este repositório é só o instalador. O código-fonte não é aberto.
 
 O autor autoriza o Apps2Samsung e o TV-Store a redistribuir o arquivo `TzPlay.wgt` publicado nas Releases deste repositório.
 
-## Preço
+## Gratuito, com doação opcional
 
 - Download: grátis
-- Teste: 7 dias nesta TV
-- Depois: **R$ 39,90 vitalício por TV**
+- Uso: completo, sem teste e sem ativação
+- Doação: voluntária, se você quiser apoiar o desenvolvimento
 
-O pagamento é por Pix, fora da loja Samsung. A TV mostra um código. Envie esse código para [michaeldrezende@gmail.com](mailto:michaeldrezende@gmail.com) depois do Pix. Você recebe o código de ativação para digitar no próprio aplicativo.
+Nada no aplicativo depende de pagamento. Quem não doar usa o TzPlay por completo.
 
-Página de instalação e compra: [https://michaellrz.github.io/TzPlay-app/](https://michaellrz.github.io/TzPlay-app/)
+Para doar, use o Pix e, se quiser, avise [michaeldrezende@gmail.com](mailto:michaeldrezende@gmail.com).
+
+Página de instalação: [https://michaellrz.github.io/TzPlay-app/](https://michaellrz.github.io/TzPlay-app/)
 
 ## Instalar com Apps2Samsung
 
@@ -27,8 +29,6 @@ A TV Samsung não instala este arquivo sozinha. É preciso o modo desenvolvedor 
 4. Instale o TzPlay na TV.
 
 Sem o modo desenvolvedor, a TV recusa o app.
-
-Quem já usa o catálogo comunitário pode esperar a entrada do TzPlay na busca. Enquanto isso, o link acima em **Your sources** já instala.
 
 ## Atualizar
 
